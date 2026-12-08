@@ -1,0 +1,7 @@
+pytesseract
+pillow
+opencv-python-headless
+numpy
+pandas
+pdf2image
+pytest
